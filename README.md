@@ -92,6 +92,8 @@ plt.axis('oN')
 
 ![Output Image](output_6_1.png)
 
+![Output Image](output_9_1.png)
+
 
 ---
 
